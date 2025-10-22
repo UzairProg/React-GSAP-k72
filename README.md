@@ -2,8 +2,6 @@
 
 A modern, highly animated portfolio-style website built with React, GSAP, and Tailwind CSS. Features smooth page transitions, scroll-triggered animations, and immersive UI effects inspired by creative agency design patterns.
 
-![Project Preview](https://via.placeholder.com/800x400/000000/FFFFFF?text=React+GSAP+K72+Portfolio)
-
 ## ✨ Features
 
 ### 🎬 Advanced Animations
@@ -137,12 +135,6 @@ Full-screen navigation menu with animated links and hover effects.
 ### ScrollTrigger Sections
 Components with scroll-based pinning and content changes (e.g., Agence page).
 
-### Video Background
-Full-screen video integration for immersive landing pages.
-
-
-> **Note:** Replace placeholder images with actual screenshots or GIFs of your project
-
 ## 🚀 Deployment
 
 This project can be easily deployed to various hosting platforms:
@@ -227,7 +219,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ⭐ If you find this project helpful, please give it a star!
 
 **Made with ❤️ using React, GSAP, and Tailwind CSS**
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.

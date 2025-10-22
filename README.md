@@ -21,13 +21,13 @@ A modern, highly animated portfolio-style website built with React, GSAP, and Ta
 ### Home Page
 ![Home Page](./public/screenshots/homePage.png)
 
-### Navigation Menu
+### Navigation Menu (GIF)
 ![Navigation](./public/screenshots/navbar.gif)
 
-### Agency Page
+### Agency Page (GIF)
 ![Agency Page](./public/screenshots/agence.gif)
 
-### Projects
+### Projects (GIF)
 ![Projects](./public/screenshots/projets.gif)
 
 ### 🚀 Performance
